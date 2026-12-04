@@ -24,7 +24,9 @@ const qi_refining = [
   "Aliens", "Ghost/Spirits", "Fairy Tale", "Royalty", "Canon",
   "Canon-Divergent", "Road Trip", "Domestic", "Coffee Shop",
   "Flower Shop", "School (high school, university, etc)", "Reincarnation",
-  "Streamers/Content Creator",
+  "Streamers/Content Creator", "Pokemon", "Eldritch Horror", "Cosmic Horror",
+  "Amnesia", "Kid Fic", "Forced Proximity", "Let Me Be Weak, Let Me Sleep",
+  "In Vino Veritas", "Magic",
 ];
 
 const core_formation = [
