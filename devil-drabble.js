@@ -41,7 +41,7 @@ const core_formation = [
   "Starry Winter Night", "Footprints in the Snow", "Long, Dark Evenings",
   "Snowball Fight", "Meeting the Family", "Family Reunion",
   "The Grinch", "The Ghost of Christmas Past", "O Holy Night",
-  "Hibernation",
+  "Hibernation", "Ugly Christmas Sweater",
 ];
 
 const golden_core = [
