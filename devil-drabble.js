@@ -26,7 +26,7 @@ const qi_refining = [
   "Flower Shop", "School (high school, university, etc)", "Reincarnation",
   "Streamers/Content Creator", "Pokemon", "Eldritch Horror", "Cosmic Horror",
   "Amnesia", "Kid Fic", "Forced Proximity", "Let Me Be Weak, Let Me Sleep",
-  "In Vino Veritas", "Magic",
+  "In Vino Veritas", "Magic", "Cults",
 ];
 
 const core_formation = [
@@ -41,7 +41,7 @@ const core_formation = [
   "Starry Winter Night", "Footprints in the Snow", "Long, Dark Evenings",
   "Snowball Fight", "Meeting the Family", "Family Reunion",
   "The Grinch", "The Ghost of Christmas Past", "O Holy Night",
-  "Hibernation", "Ugly Christmas Sweater",
+  "Hibernation", "Ugly Christmas Sweater", "Christmas Parades"
 ];
 
 const golden_core = [
